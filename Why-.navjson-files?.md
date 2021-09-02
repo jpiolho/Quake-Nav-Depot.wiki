@@ -1,0 +1,1 @@
+.navjson files are a representation of the .nav files but in JSON format. .nav is a binary format and Git works best when working with text files, which is the case with .navjson. These files are human readable and you can easily track changes across a nav. 
