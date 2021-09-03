@@ -6,6 +6,7 @@ Having done the navigation for a lot of maps now, I've gathered a bunch of sugge
 ## Bugsfixes
 * Dying while having the nav editor open, turning it off and then respawning, will crash the game.
 * When linking an elevator top and bottom together, it creates a two-way elevator. The top one should be 'Walk Off Ledge'.
+* Improved edict detection. e2m6 and e3m4 have issues when loading the navs that the links will have different edicts connected to them instead of the ones that it was saved with.
 
 ## Editor
 * View traversals for the currently selected node, just like bot_drawnavnodes 1.
