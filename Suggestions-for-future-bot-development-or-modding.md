@@ -31,7 +31,7 @@ Having done the navigation for a lot of maps now, I've gathered a bunch of sugge
 ## Behavior
 * **Underwater**: If running low on air, surface for a gasp if close to surface.
 * **Lava**: Lava nodes are no-go unless bot has pentagram which allows him to move through lava. This would allow the lava secret in e1m8.
-* **Slime / Acid**: Bot avoids taking these unless it has the protection suit or has no other option. An estimate of damage that it'd take could be factored into the decision so it could traverse these nodes without the suit.
+* **Slime / Acid**: Bot avoids taking these unless it has the protection suit or has no other option. An estimate of damage that it would take could be factored into the decision so it could potentially traverse these nodes without the suit if it has enough health to do so.
 * **Panic**: Sometimes it's possible to save yourself from lava, slime and acid. So if the bot ends up falling into these, make it try to escape to the closest safe node if there's a path. Regardless if it has a pentagram or suit.
 * **Water air time**: Similar logic to the previous, in that calculates distance underwater to know if it needs a suit or not before attempting to traverse a path. This can get messy though, like.. how to distinguish between paths that are fully underwater and those where it can take a gasp in the middle. This could potentially be solved by using the 'force air gasping' trick right now which is to put a non-underwater node in the middle of the path.
 
