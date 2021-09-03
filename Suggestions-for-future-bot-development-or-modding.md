@@ -1,6 +1,6 @@
 This page was written by JPiolho:
 
-Having done the navigation for a lot of maps now, I've gathered a bunch of suggestions and ideas for future improvement of the bots. Either by Quake developers or community made mods, I wanted to have a list public for reference for everyone that I can update. So, without further ado, here's the list:
+Having done the navigation for a lot of maps now, I've gathered a bunch of suggestions and ideas for future improvement of the bots. Either by Quake developers or community made mods, I wanted to have a list public for reference for everyone, so that they can reference it and that I can keep it updated. So, without further ado, here's the list:
 
 
 ## Bugsfixes
