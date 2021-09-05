@@ -17,7 +17,7 @@ Having done the navigation for a lot of maps now, I've gathered a bunch of sugge
 * Cvar to set the default node radius
 * Cvar or toggle to allow node placement anywhere. Makes it easier to do some special areas where there's a lot of complex geometry.
 * Toggle to allow locking the Z level of a node when moving it.
-* Console command to teleport to a specific node id
+* Console command to teleport to a specific node id. It would be super useful when linking teleports together.
 
 ## Navigation
 * **Low Priority node flag**: Bot will favor another route if available before considering this one. Useful to do 'logic' if a route needs some trigger first.
