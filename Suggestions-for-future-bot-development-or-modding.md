@@ -17,12 +17,14 @@ Having done the navigation for a lot of maps now, I've gathered a bunch of sugge
 * Cvar to set the default node radius
 * Cvar or toggle to allow node placement anywhere. Makes it easier to do some special areas where there's a lot of complex geometry.
 * Toggle to allow locking the Z level of a node when moving it.
+* Console command to teleport to a specific node id
 
 ## Navigation
 * **Low Priority node flag**: Bot will favor another route if available before considering this one. Useful to do 'logic' if a route needs some trigger first.
 * **Strafe longjump**: Bot will jump further by doing a strafe jump. Some deathmatch maps have items that you can't get to otherwise.
 * **Rocketjump**: Bot will attempt to jump up with a rocket. Only if it has health to spare. 
 * **Walk / jump if unobstructed**: Kinda like a Hazard node but for links. It traces towards the next node to check if there's a collision. If there is, then this link is no-go. Useful to check if certain paths are available.
+* **Wait**: Bot waits here for a few seconds. Useful when some triggers or actions are delayed.
 * **Multiple Train edicts**: Train links are able to use multiple edicts. Eg, to support e3m4 which has 2 trains going around in the same path.
 * **Chain multiple edicts**: Being able to chain multiple edicts into a link. Eg, need to click 2 buttons before proceeding. Need to shoot 4 things before proceeding. Plenty of id1 maps have these kind of puzzles.
 * **Keys**: If a door / button that the bot wants to use requires a key, it needs to fetch that key first. Co-op support basically.
