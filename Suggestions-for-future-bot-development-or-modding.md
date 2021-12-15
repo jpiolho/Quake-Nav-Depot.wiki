@@ -6,17 +6,17 @@ Having done the navigation for a lot of maps now, I've gathered a bunch of sugge
 ## Bugsfixes
 * Dying while having the nav editor open, turning it off and then respawning, will crash the game.
 * When linking an elevator top and bottom together, it creates a two-way elevator. The top one should be 'Walk Off Ledge'.
-* Improved edict detection. e2m6 and e3m4 have issues when loading the navs that the links will have different edicts connected to them instead of the ones that it was saved with.
+* ~~Improved edict detection. e2m6 and e3m4 have issues when loading the navs that the links will have different edicts connected to them instead of the ones that it was saved with.~~
 
 ## Editor
 * View traversals for the currently selected node, just like bot_drawnavnodes 1.
 * Fixing the dynamic traversal issue:
   * Able to trigger traversal generation for the currently selected node, instead of only when saving.
   * Able to toggle lock these traversals so they don't change on save, unless the node gets moved / flags changed.
-* When inside a liquid, create a node in front of the player instead of where aiming in the distance. Makes it a lot easier to do big stretches of water.
-* Cvar to set the default node radius
-* Cvar or toggle to allow node placement anywhere. Makes it easier to do some special areas where there's a lot of complex geometry.
-* Toggle to allow locking the Z level of a node when moving it.
+* ~~When inside a liquid, create a node in front of the player instead of where aiming in the distance. Makes it a lot easier to do big stretches of water.~~
+* ~~Cvar to set the default node radius~~
+* ~~Cvar or toggle to allow node placement anywhere. Makes it easier to do some special areas where there's a lot of complex geometry.~~
+* ~~Toggle to allow locking the Z level of a node when moving it.~~
 * Console command to teleport to a specific node id. It would be super useful when linking teleports together.
 
 ## Navigation
